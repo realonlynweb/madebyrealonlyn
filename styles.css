@@ -40,3 +40,19 @@
 .party-spark{display:flex}
 .party-stars{display:flex;gap:.9em;letter-spacing:0}
 .scroll-hint i{display:inline-flex;line-height:1}
+
+/* NOIR project preview: the portfolio's miniature-site composition. */
+.visual-noir{container-type:inline-size;background:radial-gradient(ellipse at 76% 45%,#4a2c15 0%,#20150e 32%,#0d0b0b 70%)}
+.visual-noir::after{content:"";position:absolute;left:8%;right:5%;bottom:40px;height:1px;background:linear-gradient(90deg,transparent,rgba(208,151,82,.18),transparent);pointer-events:none}
+.noir-light{position:absolute;width:60%;height:135%;right:-6%;top:-22%;background:linear-gradient(115deg,transparent 28%,rgba(226,162,83,.09) 48%,rgba(240,189,119,.15) 52%,transparent 72%);transform:rotate(9deg);pointer-events:none}
+.noir-ground{position:absolute;right:9%;bottom:24px;width:42%;height:28px;border-radius:50%;background:radial-gradient(ellipse,rgba(200,140,68,.22),rgba(83,48,20,.06) 55%,transparent 72%);filter:blur(5px);pointer-events:none}
+.noir-product{position:absolute;width:52%;max-width:192px;aspect-ratio:4 / 5;right:2%;top:50%;transform:translateY(-46%);filter:drop-shadow(0 10px 12px rgba(0,0,0,.4));transition:transform .45s cubic-bezier(.2,.65,.3,1)}
+.noir-product img{display:block;width:100%;height:auto;clip-path:polygon(50.5% 11.6%,66.2% 12.2%,67.1% 16.7%,63.1% 30.3%,61.3% 30.8%,61.2% 34.2%,69.3% 35.6%,73% 38.5%,78.3% 62.5%,77.1% 68.3%,71.2% 83.3%,68.3% 87.6%,65% 89%,28% 88.5%,25.7% 86.8%,21.3% 77%,20.7% 67.7%,21.3% 53%,31.5% 36.3%,34% 35%,39.4% 34.2%,39.4% 31.3%,35.2% 30.1%,31.3% 26.1%,40.8% 15.3%)}
+.visual-copy.noir-copy{left:22px;top:56px;max-width:52%;color:#f3e7d6}
+.noir-copy small{color:#d5b68f;font-size:5.5px;letter-spacing:.14em;margin-bottom:12px}
+.noir-copy b{font-size:clamp(22px,6.6cqw,27px);line-height:1.12;letter-spacing:-.08em}
+.noir-copy>span{display:block;margin-top:12px;color:#cbb69a;font-size:5.5px;letter-spacing:.17em}
+.noir-edition,.noir-acts{position:absolute;bottom:15px;font-size:6px;letter-spacing:.18em;color:#b79a75}
+.noir-edition{left:22px}.noir-acts{right:15px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.project-card:hover .noir-product{transform:translateY(-46%) scale(1.035)}}
+@container(max-width:290px){.visual-copy.noir-copy{left:18px}.noir-copy b{font-size:22px}.noir-product{right:0}.noir-edition{left:18px}}
